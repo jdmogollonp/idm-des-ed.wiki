@@ -1,6 +1,6 @@
 
 <p align="center">
-<h1 align="center"> A cloud-based web application for automated input data management for DES models of Emergency Departments 
+<h1 align="center"> Towards A cloud-based web application for automated input data management for DES models of Emergency Departments 
  </h1>
 </p>
 
